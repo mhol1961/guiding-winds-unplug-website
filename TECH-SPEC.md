@@ -236,7 +236,7 @@ export const inquire = defineAction({
     lastName: z.string().min(1).max(60),
     email: z.string().email(),
     phone: z.string().optional(),
-    week: z.string(),                     // "BVI · Jan 9–16, 2027"
+    week: z.string(),                     // "BVI · Feb 6–13, 2027"
     partySize: z.string(),
     notes: z.string().max(1000).optional(),
     region: z.enum(['bvi', 'bahamas', 'mediterranean']),

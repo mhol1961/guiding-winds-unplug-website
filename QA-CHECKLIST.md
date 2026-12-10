@@ -135,7 +135,7 @@ Verify on each:
 - [ ] Brand naming is consistent: "Guiding Winds Unplug" everywhere. Never "Guiding Winds 'Unplug'" with quotes. Never "GuidingWinds" concatenated.
 - [ ] No banned words present: luxurious / ultimate / perfect / transformative / amazing.
 - [ ] No exclamation marks in body copy. Headlines reviewed for tone.
-- [ ] All dates correctly formatted: "Jan 9 – 16, 2027" (en-dash, no commas inside the range).
+- [ ] All dates correctly formatted: "Feb 6 – 13, 2027" (en-dash, no commas inside the range).
 - [ ] All pricing displays as `$3,550` (comma, no trailing zero, USD).
 - [ ] Captain credentials and BVI permit numbers are accurate (if displayed).
 - [ ] All testimonials have real names, locations, and voyage dates. Permissions on file (Mark to confirm with Dodie).

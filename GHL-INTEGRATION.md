@@ -172,7 +172,7 @@ These are populated by the website's Astro Actions when creating a contact:
 
 | Custom Field key | Type | Source | Notes |
 |---|---|---|---|
-| `preferred_week` | string | Inquiry form | e.g., "BVI · Jan 9–16, 2027" |
+| `preferred_week` | string | Inquiry form | e.g., "BVI · Feb 6–13, 2027" |
 | `party_size` | string | Inquiry form | e.g., "2 cabins (3–4 guests)" |
 | `inquiry_notes` | text | Inquiry form notes field | Plain text |
 | `inquiry_source` | string | Hardcoded by action | "guidingwinds-unplug.com" |

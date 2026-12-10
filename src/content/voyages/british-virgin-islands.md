@@ -11,7 +11,6 @@ galleryImages:
   - { src: /img/carribean-sea-map-image.png, alt: 'Map of the British Virgin Islands showing the anchorages sailed on this voyage' }
   - { src: /img/stock/voyages/bvi/bvi-the-baths-hero.jpg, alt: 'Granite boulders of The Baths at Virgin Gorda' }
 availableWeeks:
-  - { start: '2027-01-09', end: '2027-01-16', cabinsAvailable: 6 }
   - { start: '2027-02-06', end: '2027-02-13', cabinsAvailable: 6 }
   - { start: '2027-03-06', end: '2027-03-13', cabinsAvailable: 6 }
 itinerary:
